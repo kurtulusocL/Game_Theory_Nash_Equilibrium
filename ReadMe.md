@@ -89,7 +89,7 @@ The presentation layer. All form elements are designed via the Visual Studio too
 
 | Layer | Technology |
 |---|---|
-| Language | C# (.NET 8) |
+| Language | C# (.NET 9) |
 | UI Framework | Windows Forms |
 | ORM | Entity Framework Core 8 (Code First) |
 | Database | Microsoft SQL Server |
@@ -103,15 +103,18 @@ The presentation layer. All form elements are designed via the Visual Studio too
 ## NuGet Packages
 
 ```
-Microsoft.EntityFrameworkCore                   8.0.0
-Microsoft.EntityFrameworkCore.SqlServer         8.0.0
-Microsoft.EntityFrameworkCore.Tools             8.0.0
-Microsoft.Extensions.Configuration             8.0.0
-Microsoft.Extensions.Configuration.Json        8.0.0
-Microsoft.Extensions.Configuration.FileExtensions 8.0.0
-Microsoft.Extensions.DependencyInjection       8.0.0
-PdfSharp                                        6.0.0
-System.Management                               (for hardware-based Machine ID)
+Microsoft.EntityFrameworkCore                        9.0.14
+Microsoft.EntityFrameworkCore.Abstractions           9.0.14
+Microsoft.EntityFrameworkCore.Analyzers              9.0.14
+Microsoft.EntityFrameworkCore.Design                 9.0.14
+Microsoft.EntityFrameworkCore.Relational             9.0.14
+Microsoft.EntityFrameworkCore.SqlServer              9.0.14
+Microsoft.EntityFrameworkCore.Tools                  9.0.14
+Microsoft.Extensions.Configuration                  9.0.14
+Microsoft.Extensions.Configuration.FileExtensions   9.0.14
+Microsoft.Extensions.Configuration.Json             9.0.14
+PDFsharp                                             6.2.4
+System.Management                                    9.0.14
 ```
 
 ---
@@ -123,7 +126,7 @@ SQL Server with EF Core Code First migrations.
 **Connection string** (appsettings.json):
 ```json
 "ConnectionStrings": {
-  "DefaultConnection": "Server=.;Database=NashGameDb;Trusted_Connection=True;TrustServerCertificate=True;"
+  "DefaultConnection": "Your_Connection_String"
 }
 ```
 
@@ -138,7 +141,7 @@ SQL Server with EF Core Code First migrations.
 ### Prerequisites
 - Windows OS
 - Visual Studio 2022+
-- .NET 8 SDK
+- .NET 9 SDK
 - Microsoft SQL Server (local instance)
 
 ### Setup
